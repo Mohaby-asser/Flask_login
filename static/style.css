@@ -1,0 +1,5 @@
+body { font-family: Arial; background: #f2f4f7; }
+.container { width: 400px; margin: 40px auto; }
+.card { background: white; padding: 20px; border-radius: 12px; margin-top: 20px; }
+input, button { width: 100%; padding: 10px; margin-top: 10px; }
+button { background: #2563eb; color: white; border: none; border-radius: 8px; }
